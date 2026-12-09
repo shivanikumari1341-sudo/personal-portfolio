@@ -1,0 +1,366 @@
+     *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: rgb(5, 5, 28);
+            color: white;
+            line-height: 2;
+        }
+        .nav{   
+            height: 60px;
+            background-color: rgb(5, 5, 28);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 17px;
+            border-bottom: 1px solid #20263a;
+        }
+        .nav-menu{
+            display: flex;
+            gap: 30px;
+        }
+        .nav-menu a{  
+            color: white;
+            font-size: 14px;
+            transition: 0.3s;
+            gap: 40px; 
+        }
+        .nav-menu a:hover{
+            color: #9b70ff;
+        }
+        .logo h1{
+            font-size: 25px;
+            color: white;
+        }
+        .logo::first-letter{
+            color: rgb(221, 39, 39);
+        }
+        .nav-btn button{    
+            color: white;
+            border-radius: 5px;
+            background: linear-gradient(90deg, rgba(132, 132, 222, 0.916), rgb(187, 117, 187),rgb(183, 113, 124));
+            transition: 0.3s;
+            padding: 10px 18px;
+        }
+        .nav-btn:hover{
+            transform: translateY(-3px);
+        }
+        .home{
+            min-height: 400px;
+            display: flex;
+            justify-content: space-between;
+            text-align: center;
+            gap: 40px;
+            padding: 45px 5%;
+        }
+        .home-content{
+            width: 50%;
+        }
+        .tag{
+            color: rgb(103, 103, 232);
+            background-color: #15112d;
+            padding: 5px 10px;
+            border-radius: 4px;
+            margin-bottom: 10px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            font-size: 25px;
+        }
+        .home h1{
+            font-size: 90px;
+        }
+        .home h1 span{
+            color: rgb(99, 99, 254);
+        }
+        .home h2{
+            font-size: 40px;
+        }
+        .description{
+            color: rgb(149, 149, 165);
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+    .btn1{
+        display: inline-block;
+        gap: 40px;
+        margin-top: 25px;
+        padding: 9px 25px;
+        border: 1px solid rgb(109, 109, 142);
+        border-radius: 5px;
+        background: linear-gradient(90deg, rgba(132, 132, 222, 0.916), rgb(187, 117, 187),rgb(183, 113, 124));
+    }
+    .btn1:hover{
+        transform: translate(-5px,-5px);
+        color: white;
+        border-color: rgb(87, 87, 204);
+    }
+    .btn2{
+        display: inline-block;
+        padding: 10px 30px;
+        border: 1px solid rgb(109, 109, 142);
+        border-radius: 5px;
+    }
+    .btn2:hover{
+        transform: translate(-5px,-5px);
+        color: rgb(87, 87, 204);
+        border-color: rgb(87, 87, 204);
+    }
+    .home-content h4{
+        color: rgb(152, 152, 186);
+        font-size: 15px;
+        margin-top: 30px;
+        margin-bottom: 15px;
+        letter-spacing: 1px
+    }
+    .icon{
+        display: flex;
+        gap: 50px;
+        height: 50px;
+        width: 50px;
+    }
+    .profile-img{
+        width: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .profile-img img{
+        height: 600px;
+        border-radius: 50%;
+        border: 5px groove rgb(74, 28, 116);
+    }
+    .about-left{ 
+        min-height: 100px;
+        display: flex;
+        justify-content: space-between;
+        padding: 45px 5%;
+    }
+    .about-content{
+            width: 50%;
+        }
+    .content{
+        color: rgb(103, 103, 232);
+        background-color: #15112d;
+        padding: 5px 10px;
+        border-radius: 4px;
+        font-weight: bold;
+        letter-spacing: 1px;
+        font-size: 15px;
+        }
+
+    .about-left h2{
+        font-size: 33px;
+    }
+    .about-left p{
+        color: rgb(149, 149, 165);
+        margin-bottom: 15px;
+        font-size: 18px;
+    }
+    .about-left button{
+        display: flex;
+        padding: 10px 30px;
+        border: 1px solid rgb(109, 109, 142);
+        border-radius: 5px;
+        background-color: transparent;
+        color: white;
+    }
+    .about-right{ 
+        min-height: 200px;
+        width: 50%;
+        display: flex;
+        flex-direction: column;
+        padding: 45px 5%;
+    }
+    .start{
+        flex: 1;
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+    .card{
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 22px 12px;
+        border-bottom: 1px solid rgb(38, 38, 71);
+    }
+    .start-icon{
+        width: 43px;
+        height: 43px;
+        display: grid;
+        place-items: center;
+        background-color: rgb(38, 38, 91);
+        color: rgb(163, 163, 246);
+        border-radius: 10px;
+        font-size: 20px;
+    }
+    .card h3{
+        font-size: 22px;
+    }
+    .card p{
+        font-size: 12px;
+        color: rgb(155, 155, 186);
+    }
+    .skills-section{
+        padding: 45px 5%;
+    }
+    .section-heading{
+        text-align: center;
+        margin-bottom: 35px; 
+    }
+    .section-heading h2{
+        font-size: 25px;
+    }
+    .section-heading h2::after{
+        content: "";
+        display: block;
+        width: 45px;
+        height: 3px;
+        background-color: rgb(119, 119, 244);
+        margin: 9px auto 0;
+        border-radius: 5px;
+    }
+    .skills{
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+        gap: 28px 55px;
+    }
+    .skill-info{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+    .skill-info span{
+        color: #b7b8c9;
+        font-size: 20px;
+        font-weight: bold;
+    }
+    progress{
+        height: 7px;
+        border-radius: 10px;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: blue;
+    }
+
+    .own{
+        padding: 30px 3%;
+    }
+    .tag{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+    }
+    h2{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        font-size: 25px;
+    }
+    .own-text{
+        text-align: center;
+        max-width: 650px;
+        margin: 10px auto;
+        color: rgb(171, 171, 249);
+        font-size: 21px
+    }
+.contact-section{
+    display: grid;
+    grid-template-columns: 1fr 1fr 0.7fr;
+    gap: 30px;
+    align-items: center;
+    background: rgb(13, 13, 40);
+    margin-left: 40px;
+    margin-right: 40px;
+    margin-top: 40px;
+    padding: 10px;
+}
+.contact-text h2{
+    font-size: 25px;
+    margin: 10px 0;
+}
+.contact-text p{
+    font-size: 20px;
+    color: rgb(144, 144, 190);
+    margin-bottom: 20px;
+}
+.contact-text a{
+    font-size: 20px;
+}
+.quote-card{
+    background: rgb(15, 15, 50);
+    border: 1px solid rgb(49, 49, 91);
+    border-radius: 10px;
+    padding: 22px;
+}
+.quote-mark{
+    font-size: 38px;
+    line-height: 1;
+    color: rgb(110, 110, 202);
+}
+.quote-card p{
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: rgb(177, 177, 199);
+}
+.quote-card h4{
+    font-size: 22px;
+}
+.quote-card > span:last-child{
+    font-size: 11px;
+    color: rgb(145, 145, 169);
+}
+.quote-card h6{
+    font-size: 15px;
+}
+.social-link{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.social-link h4{
+    font-size: 28px;
+    color: rgb(177, 177, 246);
+}
+.social-link a{
+    font-size: 24px;
+    color: rgb(172, 172, 195);
+}
+.social-link a:hover{
+    color: #a78bfa;
+}
+
+.contact-form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    background-color: #060915;
+}
+label{
+    display: inline-block;
+    width: 110px;
+    margin-right: 10px;
+}
+input{
+    padding: 8px;
+    width: 250px;
+}
+footer{
+    padding: 20px 7%;
+    border-top: 1px solid #20283c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    color: #8e96ab;
+    font-size: 20px;
+    background-color: #060915;
+
+}
